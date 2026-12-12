@@ -120,12 +120,18 @@ button:focus-visible,a:focus-visible,summary:focus-visible {
     opacity: .65;
 }
 
+.social.linkedin { --social-icon: url("social-linkedin.svg"); }
+.social.instagram { --social-icon: url("social-instagram.svg"); }
+.social.github { --social-icon: url("social-github.svg"); }
+.social.email { --social-icon: url("social-email.svg"); }
+.social.xiaohongshu { --social-icon: url("social-xiaohongshu.svg"); }
+
 .social-icon {
     width: 17px;
     height: 17px;
     background: currentColor;
-    -webkit-mask: var(--icon) center / contain no-repeat;
-    mask: var(--icon) center / contain no-repeat;
+    -webkit-mask: var(--social-icon) center / contain no-repeat;
+    mask: var(--social-icon) center / contain no-repeat;
 }
 
 .mobile-nav {
