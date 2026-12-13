@@ -6,9 +6,12 @@ let opener;
 function displayPhoto(index) {
     selected = (index + photos.length) % photos.length;
     const button = photos[selected];
+    const thumbnail = button.querySelector('img');
     const image = lightbox.querySelector('img');
+    const aspect = Number(thumbnail.getAttribute('width')) / Number(thumbnail.getAttribute('height'));
+    image.style.setProperty('--photo-ratio', aspect);
     image.src = button.dataset.full;
-    image.alt = button.querySelector('img').alt;
+    image.alt = thumbnail.alt;
     lightbox.querySelector('figcaption').textContent = button.dataset.caption;
 }
 

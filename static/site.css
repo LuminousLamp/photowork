@@ -606,11 +606,18 @@ html:has(#lightbox[open]) {
     pointer-events: none;
 }
 
+#lightbox .lightbox-image {
+    container-type: size;
+    place-self: stretch;
+    display: grid;
+    place-items: center;
+}
+
 #lightbox img {
     max-height: 100%;
     max-width: 100%;
-    width: auto;
-    height: auto;
+    width: min(100cqw, calc(100cqh * var(--photo-ratio, 1)));
+    height: min(100cqh, calc(100cqw / var(--photo-ratio, 1)));
     object-fit: contain;
     pointer-events: auto;
 }
