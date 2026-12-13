@@ -16,7 +16,6 @@ photos.forEach((button, index) => button.addEventListener('click', () => {
     opener = button;
     displayPhoto(index);
     lightbox.showModal();
-    lightbox.querySelector('.lightbox-close').focus();
 }));
 lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
 lightbox.querySelector('.lightbox-prev').hidden = photos.length < 2;
